@@ -1,0 +1,15 @@
+[general]
+name=QGeoAgenticAI
+qgisMinimumVersion=3.0
+description=AI Agents creating QGIS recipes
+version=0.1
+author=DS You
+email=dsyou@example.com
+about=LangChain-based multi-agent system for automating QGIS workflows via executable recipes.
+tracker=https://github.com/dsyou20/QGeoAgenticAI/issues
+repository=https://github.com/dsyou20/QGeoAgenticAI
+tags=ai,agent,langchain,automation,python,recipe
+category=Plugins
+icon=resources/icon.png
+experimental=True
+
